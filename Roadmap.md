@@ -15,5 +15,7 @@
 * Rules
   * A comprehensive, working set of Apex rules that are already being used by other static analysis tools and will be familiar to users
   * An initial mechanism that allows shared functionality between rules. This could be achieved using decorators or another applicable design patter. At a high level:
+
+
 ![image](https://github.com/user-attachments/assets/24998b19-283b-448c-b3aa-91c759d8f414)
   * Fully functional rule package imports.
