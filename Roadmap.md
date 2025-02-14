@@ -10,6 +10,9 @@
 * Documentation 
   * Basic guidance for execution and rule customization and a quick introduction to the tree-sitter query syntax.
   * This wiki
+  * Initial ruleset of ~60 will have progress posted on this Wiki and updated as the queries and the rules themselves are validated.
+  * Ongoing documentation: tree-sitter queries, predicates, directives, quantifiers, etc. Landmines and performance considerations
+
 
 # Going Forward
 * Rules
