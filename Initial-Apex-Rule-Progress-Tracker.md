@@ -1,10 +1,17 @@
+
+
+<table>
+    <tr><td>- [ ]</td></tr>
+</table>
+
+
 # Progress Tracker
 
 | Query| method| func test| unit test| int test| rule| | 
 
 | -----| ------| ---------| ---------| --------| ------------------------------------------------| 
 
-| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     |                                      |
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | 
 
 | - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexAssertionsShouldIncludeMessage| 
 
