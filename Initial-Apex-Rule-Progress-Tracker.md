@@ -1,4 +1,4 @@
-|[]|[]|[]|[]|[]||Query|method|func test|unit test|int test|rule||
+|Query|method|func test|unit test|int test|rule||
 |--|--|--|--|--|------------------------------------------------|
 |[]|[]|[]|[]|[]|ApexAssertionsShouldIncludeMessage|
 |[]|[]|[]|[]|[]|ApexBadCrypto|
