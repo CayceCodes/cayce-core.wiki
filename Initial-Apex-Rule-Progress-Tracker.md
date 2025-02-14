@@ -1,4 +1,66 @@
-| Query | Method | Functional Tests | Unit Test | Integration Test | Rule |
-| --- | --- | --- | --- | --- | --- |
-| :white_check_mark: | Get User By Id RESTful API Method [GET] querystring id {int} | user.getbyid.test.js passes `user.getbyid` GET /users/{id} expected to return JSON response with fields username, email and profile picture URL for valid input of 123456 . If a non-existent user is requested, the service should throw an error. 100% coverage on test cases. | UserGetByIdUnitTest.test.js passes `user.getbyid` unit tests GET /users/{id} expected to return JSON response with fields username, email and profile picture URL for valid input of 123456 . If a non-existent user is requested, the service should throw an error. Code coverage: 90% | Integration Test UserGetByIdIntegrationTest.test.js passes `user.getbyid` integration test GET /users/{id} expected to return JSON response with fields username, email and profile picture URL for valid input of 123456 . If a non-existent user is requested, the service should throw an error. No mocking involved | The rule specifies that all RESTful API methods must include at least one query parameter with integer values (except GET). |
-| POST /users/ 1.0 2022-01-02T13:00:00Z Zulu time zone, UTC+0 ( GMT ) 20 ms - HTTP/1.1 201 Created | Create New User RESTful API Method [POST] JSON body {username string email string profile_picture_url URL} querystring id int optional | user.create.test.js passes `user.create` functional tests for POST /users/ expected to return a valid response with fields username, email and profile picture URL on success. If the input contains invalid data (e.g., non-existent profile picture), it should throw an error. 95% coverage on test cases | UserCreateUnitTest.test.js passes `user.create` unit tests for POST /users/ expected to return JSON response with fields username, email and profile picture URL for valid input of {username: 'new_user', email: 'new@user.com', image_url: 'https://example.com/image.jpg'}. If the input contains invalid data (e.g., non-existent profile picture), it should throw an error. 85% coverage on test cases | Integration Test UserCreateIntegrationTest.test.js passes `user.create` integration test for POST /users/ expected to return a valid response with fields username, email and profile picture URL on success. No mocking involved | The rule specifies that all RESTful API methods must validate user input data before processing it (username, email, password). |
+| s-expression       | Validate           | CLI test, isolated | CLI integrated     | Unit test          | Documented         | Rule 
+| ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ |
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexAssertionsShouldIncludeMessage
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexBadCrypto
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexCRUDViolation
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexCSRF
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexDangerousMethods
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexDoc
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexInsecureEndpoint
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexOpenRedirect
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexSharingViolations
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexSOQLInjection
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexSuggestUsingNamedCred
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexUnitTestClassShouldHaveAsserts
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexUnitTestClassShouldHaveRunAs
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexUnitTestMethodShouldHaveIsTestAnnotation
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexUnitTestShouldNotUseSeeAllDataTrue
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexXSSFromEscapeFalse
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ApexXSSFromURLParam
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidDebugStatements
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidDeeplyNestedIfStmts
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidDirectAccessTriggerMap
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidGlobalModifier
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidHardcodingId
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidLogicInTrigger
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidNonExistentAnnotations
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | AvoidNonRestrictiveQueries
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ClassNamingConventions
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | CognitiveComplexity
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | CyclomaticComplexity
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | DebugsShouldUseLoggingLevel
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | EagerlyLoadedDescribeSObjectResult
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | EmptyCatchBlock
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | EmptyIfStmt
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | EmptyStatementBlock
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | EmptyTryOrFinallyBlock
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | EmptyWhileStmt
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ExcessiveClassLength
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ExcessiveParameterList
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ExcessivePublicCount
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | FieldDeclarationsShouldBeAtStart
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | FieldNamingConventions
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | ForLoopsMustUseBraces
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | FormalParameterNamingConventions
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | IfElseStmtsMustUseBraces
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | IfStmtsMustUseBraces
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | InaccessibleAuraEnabledGetter
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | LocalVariableNamingConventions
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | MethodNamingConventions
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | MethodWithSameNameAsEnclosingClass
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | NcssConstructorCount
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | NcssMethodCount
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | NcssTypeCount
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | OneDeclarationPerLine
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | OperationWithHighCostInLoop
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | OperationWithLimitsInLoop
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | OverrideBothEqualsAndHashcode
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | PropertyNamingConventions
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | QueueableWithoutFinalizer
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | StdCyclomaticComplexity
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | TestMethodsMustBeInTestClasses
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | TooManyFields
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | UnusedLocalVariable
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | UnusedMethod
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | WhileLoopsMustUseBraces
+| ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ |
