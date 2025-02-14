@@ -1,132 +1,134 @@
 # Progress Tracker
 
-|Query|method|func test|unit test|int test|rule                                            |
+| Query| method| func test| unit test| int test| rule| | 
 
-|-----|------|---------|---------|--------|------------------------------------------------|
+| -----| ------| ---------| ---------| --------| ------------------------------------------------| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexAssertionsShouldIncludeMessage|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     |                                      |
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexBadCrypto|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexAssertionsShouldIncludeMessage| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexCRUDViolation|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexBadCrypto| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexCSRF|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexCRUDViolation| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexDangerousMethods|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexCSRF| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexDoc|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexDangerousMethods| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexInsecureEndpoint|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexDoc| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexOpenRedirect|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexInsecureEndpoint| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexSharingViolations|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexOpenRedirect| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexSOQLInjection|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexSharingViolations| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexSuggestUsingNamedCred|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexSOQLInjection| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexUnitTestClassShouldHaveAsserts|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexSuggestUsingNamedCred| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexUnitTestClassShouldHaveRunAs|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexUnitTestClassShouldHaveAsserts| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexUnitTestMethodShouldHaveIsTestAnnotation|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexUnitTestClassShouldHaveRunAs| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexUnitTestShouldNotUseSeeAllDataTrue|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexUnitTestMethodShouldHaveIsTestAnnotation| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexXSSFromEscapeFalse|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexUnitTestShouldNotUseSeeAllDataTrue| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ApexXSSFromURLParam|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexXSSFromEscapeFalse| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidDebugStatements|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ApexXSSFromURLParam| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidDeeplyNestedIfStmts|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidDebugStatements| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidDirectAccessTriggerMap|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidDeeplyNestedIfStmts| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidGlobalModifier|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidDirectAccessTriggerMap| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidHardcodingId|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidGlobalModifier| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidLogicInTrigger|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidHardcodingId| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidNonExistentAnnotations|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidLogicInTrigger| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |AvoidNonRestrictiveQueries|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidNonExistentAnnotations| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ClassNamingConventions|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | AvoidNonRestrictiveQueries| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |CognitiveComplexity|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ClassNamingConventions| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |CyclomaticComplexity|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | CognitiveComplexity| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |DebugsShouldUseLoggingLevel|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | CyclomaticComplexity| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |EagerlyLoadedDescribeSObjectResult|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | DebugsShouldUseLoggingLevel| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |EmptyCatchBlock|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | EagerlyLoadedDescribeSObjectResult| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |EmptyIfStmt|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | EmptyCatchBlock| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |EmptyStatementBlock|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | EmptyIfStmt| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |EmptyTryOrFinallyBlock|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | EmptyStatementBlock| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |EmptyWhileStmt|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | EmptyTryOrFinallyBlock| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ExcessiveClassLength|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | EmptyWhileStmt| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ExcessiveParameterList|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ExcessiveClassLength| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ExcessivePublicCount|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ExcessiveParameterList| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |FieldDeclarationsShouldBeAtStart|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ExcessivePublicCount| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |FieldNamingConventions|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | FieldDeclarationsShouldBeAtStart| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |ForLoopsMustUseBraces|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | FieldNamingConventions| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |FormalParameterNamingConventions|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | ForLoopsMustUseBraces| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |IfElseStmtsMustUseBraces|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | FormalParameterNamingConventions| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |IfStmtsMustUseBraces|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | IfElseStmtsMustUseBraces| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |InaccessibleAuraEnabledGetter|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | IfStmtsMustUseBraces| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |LocalVariableNamingConventions|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | InaccessibleAuraEnabledGetter| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |MethodNamingConventions|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | LocalVariableNamingConventions| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |MethodWithSameNameAsEnclosingClass|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | MethodNamingConventions| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |NcssConstructorCount|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | MethodWithSameNameAsEnclosingClass| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |NcssMethodCount|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | NcssConstructorCount| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |NcssTypeCount|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | NcssMethodCount| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |OneDeclarationPerLine|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | NcssTypeCount| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |OperationWithHighCostInLoop|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | OneDeclarationPerLine| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |OperationWithLimitsInLoop|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | OperationWithHighCostInLoop| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |OverrideBothEqualsAndHashcode|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | OperationWithLimitsInLoop| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |PropertyNamingConventions|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | OverrideBothEqualsAndHashcode| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |QueueableWithoutFinalizer|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | PropertyNamingConventions| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |StdCyclomaticComplexity|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | QueueableWithoutFinalizer| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |TestMethodsMustBeInTestClasses|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | StdCyclomaticComplexity| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |TooManyFields|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | TestMethodsMustBeInTestClasses| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |UnusedLocalVariable|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | TooManyFields| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |UnusedMethod|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | UnusedLocalVariable| 
 
-|- [ ]  |- [ ]   |- [ ]      |- [ ]      |- [ ]     |WhileLoopsMustUseBraces|
-|-------|--------|-----------|-----------|----------|-----------------------|
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | UnusedMethod| 
+
+| - [ ]  | - [ ]   | - [ ]      | - [ ]      | - [ ]     | WhileLoopsMustUseBraces| 
+
